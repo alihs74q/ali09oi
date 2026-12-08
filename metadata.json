@@ -1,0 +1,8 @@
+{
+  "name": "Remix Oliva Coffee - From Court to Cup",
+  "description": "Oliva specialty coffee, frappes, milkshakes, handcrafted bakery, and cold beverages featuring interactive 3D arc menu and nutrition calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

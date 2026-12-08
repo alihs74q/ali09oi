@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 260" width="100%" height="100%">
+  <!-- Left Side: Olive Bean + Coffee Cup Emblem in Vivid Emerald Green #1E8229 -->
+  <g id="bean-emblem" transform="translate(20, 10) scale(0.78)">
+    <!-- Outer Bean Green Ring -->
+    <path d="M 150 8 C 62 8 8 72 8 154 C 8 236 62 300 150 300 C 238 300 292 236 292 154 C 292 72 238 8 150 8 Z M 150 28 C 224 28 272 82 272 154 C 272 226 224 280 150 280 C 76 280 28 226 28 154 C 28 82 76 28 150 28 Z" fill="#1E8229" />
+
+    <!-- Left Bean Solid Green Crescent Arc -->
+    <path d="M 28 154 C 28 98 56 46 94 32 C 66 54 48 100 48 154 C 48 208 66 254 94 276 C 56 262 28 210 28 154 Z" fill="#1E8229" />
+
+    <!-- Right Bean Solid Green Crescent -->
+    <path d="M 272 154 C 272 98 250 48 218 32 C 242 54 256 98 256 154 C 256 166 254 178 250 188 C 263 179 272 167 272 154 Z" fill="#1E8229" />
+
+    <!-- Coffee Cup Body -->
+    <path d="M 96 172 C 96 172 100 230 150 236 C 200 230 204 172 204 172 Z" fill="#1E8229" />
+    <ellipse cx="150" cy="172" rx="54" ry="13" fill="#1E8229" />
+    <ellipse cx="150" cy="171" rx="46" ry="9" fill="#FAF7F2" />
+
+    <!-- Coffee Cup Handle -->
+    <path d="M 202 178 C 222 178 234 190 233 206 C 232 222 216 230 200 230" stroke="#1E8229" stroke-width="10" stroke-linecap="round" fill="none" />
+
+    <!-- Fluid Steam S-Curve -->
+    <path d="M 150 162 C 138 136 128 112 144 85 C 158 58 157 44 146 20" stroke="#1E8229" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  </g>
+
+  <!-- Right Side: O L I V A typography in Vivid Green -->
+  <g transform="translate(275, 20)">
+    <!-- O -->
+    <text x="10" y="142" font-family="'Playfair Display', 'Cinzel', 'Bodoni MT', 'Didot', serif" font-size="105" font-weight="700" letter-spacing="14" fill="#1E8229">O</text>
+    
+    <!-- L -->
+    <text x="105" y="142" font-family="'Playfair Display', 'Cinzel', 'Bodoni MT', 'Didot', serif" font-size="105" font-weight="700" letter-spacing="14" fill="#1E8229">L</text>
+    
+    <!-- I -->
+    <text x="190" y="142" font-family="'Playfair Display', 'Cinzel', 'Bodoni MT', 'Didot', serif" font-size="105" font-weight="700" letter-spacing="14" fill="#1E8229">I</text>
+    
+    <!-- V -->
+    <text x="240" y="142" font-family="'Playfair Display', 'Cinzel', 'Bodoni MT', 'Didot', serif" font-size="105" font-weight="700" letter-spacing="14" fill="#1E8229">V</text>
+    
+    <!-- A without crossbar matching the exact image -->
+    <g transform="translate(335, 48)">
+      <!-- Left bold slant -->
+      <path d="M 34 0 L 48 0 L 10 95 L -4 95 Z" fill="#1E8229" />
+      <!-- Right thin slant -->
+      <path d="M 34 0 L 44 0 L 74 95 L 64 95 Z" fill="#1E8229" />
+    </g>
+
+    <!-- Signature scribble under the A -->
+    <path d="M 345 155 C 340 162 335 170 342 178 C 348 184 358 172 355 160 C 352 150 347 165 352 175 C 356 182 365 174 362 165 C 359 156 364 168 368 180" stroke="#1E8229" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.9" />
+  </g>
+</svg>

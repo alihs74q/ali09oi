@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=5.0" />
+    <title>Remix Oliva Coffee - From Court to Cup</title>
+    <meta name="description" content="Oliva specialty coffee, frappes, milkshakes, handcrafted bakery, and cold beverages featuring interactive 3D arc menu and nutrition calculator." />
+    <meta property="og:title" content="Remix Oliva Coffee - From Court to Cup" />
+    <meta property="og:description" content="Oliva specialty coffee, frappes, milkshakes, handcrafted bakery, and cold beverages featuring interactive 3D arc menu and nutrition calculator." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#FAF7F2" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    
+    <!-- DNS Prefetch & Preconnect for High Speed -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="https://www.olivacafe.fun" />
+    
+    <!-- Preload Critical LCP Images (Mobile & Desktop) for Sub-second Render -->
+    <link rel="preload" as="image" href="/hero-image-640.webp" type="image/webp" media="(max-width: 640px)" fetchpriority="high" />
+    <link rel="preload" as="image" href="/hero-image-1200.webp" type="image/webp" media="(min-width: 641px)" fetchpriority="high" />
+    <link rel="preload" as="image" href="/logo.webp" type="image/webp" />
+
+    <!-- Google Identity Services for Google Drive Integration -->
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    
+    <!-- Google Fonts with display=swap for instantaneous text render on 10kb/s network -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400&family=Oswald:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;1,600;1,700&display=swap" rel="stylesheet" />
+  </head>
+  <body class="bg-[#FAF7F2] text-[#3B2219] antialiased selection:bg-[#A77958]/20 selection:text-[#3B2219] overflow-x-hidden min-h-screen">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <!-- Offline & Low Bandwidth Cache Service Worker -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js').then((reg) => {
+            document.addEventListener('visibilitychange', () => {
+              if (document.visibilityState === 'visible') {
+                reg.update().catch(() => {});
+              }
+            });
+          }).catch(() => {});
+        });
+      }
+    </script>
+  </body>
+</html>
+

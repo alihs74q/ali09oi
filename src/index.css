@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-cream: #FAF7F2;
+    --bg-caramel: #A77958;
+    --bg-espresso: #3B2219;
+    --bg-beige: #EFEAE1;
+    --bg-pink: #F8D7D6;
+    --text-caramel: #A77958;
+    --text-espresso: #3B2219;
+  }
+
+  html {
+    -webkit-tap-highlight-color: transparent;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overscroll-behavior-y: none;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+}
+
+.font-geo {
+  font-family: 'Montserrat', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-display: swap;
+}
+
+.font-condensed {
+  font-family: 'Oswald', system-ui, -apple-system, sans-serif;
+  font-display: swap;
+}
+
+.font-script {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-style: italic;
+  font-display: swap;
+}
+
+.bg-cream { background-color: #FAF7F2; }
+.bg-caramel { background-color: #A77958; }
+.bg-espresso { background-color: #3B2219; }
+.bg-beige { background-color: #EFEAE1; }
+.bg-pink { background-color: #F8D7D6; }
+.text-caramel { color: #A77958; }
+.text-espresso { color: #3B2219; }
+
+/* Mobile Touch & Performance Optimization Classes */
+.touch-action-manipulation {
+  touch-action: manipulation;
+}
+
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 400px;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF7F2;
+}
+::-webkit-scrollbar-thumb {
+  background: #DFC8B5;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #A77958;
+}
+
+
